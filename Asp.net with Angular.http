@@ -1,0 +1,6 @@
+@Asp.net_with_Angular_HostAddress = http://localhost:5095
+
+GET {{Asp.net_with_Angular_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
